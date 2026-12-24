@@ -1,6 +1,6 @@
 {
   "name": "@unabandoned/browser-unpack",
-  "version": "1.4.12",
+  "version": "1.4.13",
   "files": [
     "CHANGELOG.md",
     "bin",

@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.13](https://github.com/unabandoned/browser-unpack/compare/browser-unpack-v1.4.12...browser-unpack-v1.4.13) (2026-12-19)
+
+
+### Bug Fixes
+
+* **deps:** update dependency acorn to v8.19.2 ([#53](https://github.com/unabandoned/browser-unpack/issues/53)) ([1029f5d](https://github.com/unabandoned/browser-unpack/commit/1029f5d2f9b631ca76a460279cebeb62e6c9dcc5))
+
 ## [1.4.12](https://github.com/unabandoned/browser-unpack/compare/browser-unpack-v1.4.11...browser-unpack-v1.4.12) (2026-10-09)
 
 
