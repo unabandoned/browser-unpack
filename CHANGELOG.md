@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.14](https://github.com/unabandoned/browser-unpack/compare/browser-unpack-v1.4.13...browser-unpack-v1.4.14) (2026-12-25)
+
+
+### Dependencies & maintenance
+
+* ship only runtime files ([#59](https://github.com/unabandoned/browser-unpack/issues/59)) ([c320cfe](https://github.com/unabandoned/browser-unpack/commit/c320cfec15eb8e81b86fcd6f72c5ef338ad46d15))
+
 ## [1.4.13](https://github.com/unabandoned/browser-unpack/compare/browser-unpack-v1.4.12...browser-unpack-v1.4.13) (2026-12-19)
 
 
